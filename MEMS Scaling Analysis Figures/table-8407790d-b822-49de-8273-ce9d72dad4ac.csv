@@ -1,0 +1,8 @@
+Dataset,Purpose,Format,Size,Access Type
+Cd_Re_Correlation,Discharge coefficient model across all regimes,CSV/Excel,50 MB,Open
+CFD_Simulation_Results,Flow field validation data,HDF5/JSON,2 GB,Restricted
+MEMS_Fabrication_Tolerances,Dimensional error distributions,CSV,5 MB,Open
+Resonance_Measurements,Natural frequency vs. geometry,CSV,10 MB,Open
+Power_Efficiency_Data,Actuation power budget,JSON,2 MB,Open
+Validation_Roadmap,Timeline & milestones,PDF/Timeline,1 MB,Open
+MATLAB/Python Scripts,Model reproduction code,.m/.py,50 KB,Open

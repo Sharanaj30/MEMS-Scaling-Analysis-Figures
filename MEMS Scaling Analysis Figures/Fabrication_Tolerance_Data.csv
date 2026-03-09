@@ -1,0 +1,10 @@
+Process_Type,Feature_Size_nm,Tolerance_abs_nm,Tolerance_pct,Min_Yield,%Yield_Target,Estimated_Loss
+Advanced_Lithography,100,5,0.05%,98.7,98,1.3
+Standard_MEMS_Fab,500,50,0.1%,94.3,95,5.7
+Prototype_Dry_Etch,2000,200,0.2%,89.1,90,10.9
+Low_Cost_Asembly,10000,1000,0.5%,78.4,80,21.6
+High_Precision_MEMS,200,10,0.05%,97.5,98,2.5
+Ultra_Small_Features,50,2,0.04%,95.8,96,4.2
+Sub_Micron_Processes,200000,100,0.05%,96.2,97,3.8
+Average_Critical_Path,1000,100,0.1%,91.5,90,8.5
+Cost_Best_Practice,1000,50,0.05%,95.2,94,4.8

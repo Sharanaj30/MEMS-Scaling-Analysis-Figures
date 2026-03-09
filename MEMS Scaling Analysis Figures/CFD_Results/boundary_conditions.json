@@ -1,0 +1,39 @@
+{
+  "simulations": [
+    {
+      "name": "macro_validation",
+      "dimension_mm": 5.0,
+      "Re_range": [100, 10000],
+      "inlet_velocity_mps": [1.0, 5.0, 10.0],
+      "fluid": "ISO_VG46_hydraulic_oil",
+      "temperature_C": 40,
+      "time_steps": 1000
+    },
+    {
+      "name": "micro_transition",
+      "dimension_mm": 0.5,
+      "Re_range": [10, 1000],
+      "inlet_velocity_mps": [0.5, 2.0, 5.0],
+      "fluid": "ISO_VG46_hydraulic_oil",
+      "temperature_C": 40,
+      "time_steps": 2000
+    },
+    {
+      "name": "mems_projection",
+      "dimension_mm": 0.05,
+      "Re_range": [1, 100],
+      "inlet_velocity_mps": [0.1, 0.5, 1.0],
+      "fluid": "ISO_VG46_hydraulic_oil",
+      "Knudsen_check": true,
+      "time_steps": 5000
+    }
+  ],
+  "solver_settings": {
+    "turbulence_model": "k_omega_SST",
+    "convergence_tolerance": 1e-6,
+    "max_iterations": 5000,
+    "under_relaxation": 0.7
+  },
+  "validation_data_points": 47,
+  "experimental_correlation_source": "Eq. 3 Section 2"
+}

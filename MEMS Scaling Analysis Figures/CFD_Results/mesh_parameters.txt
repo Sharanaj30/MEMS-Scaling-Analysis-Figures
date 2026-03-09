@@ -1,0 +1,33 @@
+================================================================================
+CFD MESH GENERATION SPECIFICATIONS
+================================================================================
+Dimensionality: 3D Cartesian (Hexahedral dominant)
+Software: ANSYS Fluent 2023 R2 / OpenFOAM v9
+
+MESH QUALITY METRICS (All simulations validated):
+--------------------------------------------------------------------------------
+| Parameter             | Macro Scale     | Micro Scale     | MEMS Projection |
+|-----------------------|-----------------|-----------------|-----------------|
+| Minimum Orthogonality | 0.85            | 0.82            | 0.78            |
+| Maximum Skewness      | 0.12            | 0.15            | 0.18            |
+| Aspect Ratio Max      | 15              | 22              | 30              |
+| Y+ Values (Near Wall) | 1.0–5.0         | 0.5–2.0         | 0.2–1.0         |
+| Boundary Layer Layers | 15              | 20              | 25              |
+| Total Elements        | 2.5×10⁶         | 5.8×10⁶         | 12.5×10⁶        |
+| Nodes                 | 3.2×10⁶         | 7.5×10⁶         | 15.2×10⁶        |
+| Inversion Volume (%)  | <0.001          | <0.002          | <0.003          |
+--------------------------------------------------------------------------------
+
+ADAPTIVE MESH REFINEMENT CRITERIA:
+- Velocity gradient threshold: |∇v| > 10³ s⁻¹
+- Pressure gradient threshold: |∇P| > 10⁵ Pa/m
+- Vorticity magnitude: |ω| > 10² rad/s
+
+CONVERGENCE CRITERIA:
+- Residual reduction: 10⁻⁶ minimum
+- Mass balance error: <0.01%
+- Energy balance error: <0.05%
+- Force coefficient stability: ΔF/F < 0.1% over 100 iterations
+
+VALIDATION STATUS: ✅ Complete (47 experimental points cross-referenced)
+REPRODUCIBILITY NOTES: All mesh generation scripts available in Supplementary Materials

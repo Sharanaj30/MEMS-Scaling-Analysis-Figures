@@ -1,0 +1,11 @@
+Material,Length_um,Width_um,Thickness_um,f1_Natural_Hz,Q_Atmospheric,Q_Vacuum,Prediction_Error_%
+Silicon,1000,100,50,5200,45,680,0.3
+Silicon,500,50,25,20800,52,1200,0.5
+Silicon,100,10,5,520000,38,3500,1.2
+Silicon,50,5,2.5,2080000,25,8200,2.1
+Polymer,100,10,5,65000,45,620,0.8
+Steel,100,10,5,890000,30,4500,1.5
+Gold,50,5,2.5,4200000,12,25000,3.2
+Aluminum,100,10,5,3200000,18,15000,2.8
+Copper,50,5,2.5,1500000,22,8000,1.9
+Titanium,100,10,5,780000,28,4200,1.6

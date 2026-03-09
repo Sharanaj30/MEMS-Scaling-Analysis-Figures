@@ -1,0 +1,12 @@
+﻿Parameter,Symbol,Macro (1 mm),MEMS (100 μm),Nano (10 μm),Scaling Law
+Reynolds Number,Re,287,28.7,2.87,Re ∝ L
+Surface-to-Volume Ratio,S/V,2000 m⁻¹,20000 m⁻¹,200000 m⁻¹,S/V ∝ L⁻¹
+Entrance Length,L_e,0.5 mm,0.15 mm,0.02 mm,L_e ∝ Re·d
+Discharge Coefficient Error,ε_Cd,8.8%,25.5%,45.0%,ε_Cd ∝ Re⁰·³
+Phase Margin Loss,φ_loss,18°,96°,N/A,φ_loss ∝ ε_Cd
+Fluid/Mass Ratio,Mt/ms,0.29,492,>1000,Mt/ms ∝ L⁻²
+Critical Frequency,f_c,500 Hz,50 kHz,5 MHz,f_c ∝ L⁻²
+Knudsen Number,Kn,2.6×10⁻⁷,2.6×10⁻⁶,2.6×10⁻⁵,Kn ∝ L⁻¹
+Relative Roughness,ε/d,10⁻⁴,10⁻³,10⁻²,ε/d ∝ L⁻¹
+Thermal Time Constant,τ_th,0.15 ms,1.5 ms,15 ms,τ_th ∝ L²
+Natural Frequency,f₁,5 kHz,500 kHz,50 MHz,f₁ ∝ L⁻²
