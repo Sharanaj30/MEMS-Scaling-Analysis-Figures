@@ -1,0 +1,17 @@
+Actuator_Type,Frequency_kHz,Power_Consumption_uW,Efficiency_%
+,Junction_Temp_C,Power_Density_W_cm3,Noise_Level_dB
+Electrostatic,10,10,85,45,1.2,35
+Electrostatic,100,100,82,52,2.1,38
+Electrostatic,1000,1000,78,68,8.5,42
+Thermal,10,1000,12,75,15.2,55
+Thermal,100,10000,15,95,152.3,68
+Piezoelectric,10,100,35,48,1.8,40
+Piezoelectric,100,500,38,55,9.1,45
+Piezoelectric,1000,2500,42,68,45.6,52
+Magnetic,10,500,50,50,2.5,48
+Magnetic,100,2500,52,72,12.8,58
+Capacitive,10,200,65,47,1.5,38
+Capacitive,100,2000,68,58,15.0,44
+Capacitive,1000,20000,72,75,150.0,52
+Hydraulic_Macro,10,100000,30,42,250.0,75
+Hybrid_Pilotless,10,50,75,44,1.2,32
